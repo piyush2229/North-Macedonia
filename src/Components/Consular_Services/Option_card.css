@@ -1,0 +1,99 @@
+.option-card {
+  border: 1px solid #ccc;
+  padding: 2rem;
+  height: auto;
+  width: 100%;
+  max-width: 25rem;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: transform 0.2s;
+  margin: 1rem 0;
+}
+
+.option-card:hover {
+  transform: scale(1.05);
+}
+
+.option-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.option-text {
+  margin-top: 10px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.option-text a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.option-text a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  height: 2px; 
+  width: 50%; 
+  background-color: #333; 
+  margin: 10px auto; 
+}
+
+.img-arrow {
+  margin-top: 10px;
+}
+
+.img-arrow img {
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+  vertical-align: text-bottom;
+}
+
+@media (max-width: 768px) {
+  .option-card {
+    padding: 1.5rem;
+    margin: 1rem auto;
+  }
+
+  .option-card img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .option-text {
+    font-size: 1.1rem;
+  }
+
+  .img-arrow img {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .option-card {
+    padding: 1rem;
+  }
+
+  .option-card img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .option-text {
+    font-size: 1rem;
+  }
+
+  .img-arrow img {
+    width: 16px;
+    height: 16px;
+  }
+}

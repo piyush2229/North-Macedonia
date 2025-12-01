@@ -1,0 +1,21 @@
+.option-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .option-container {
+    padding: 1.5rem;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .option-container {
+    padding: 1rem;
+    gap: 5px;
+  }
+}

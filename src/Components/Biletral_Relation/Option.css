@@ -1,0 +1,53 @@
+.option-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.card-under-option {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .card-under-option {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 425px) {
+  .option-container {
+    padding: 1.5rem;
+  }
+  
+  .card-under-option {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 375px) {
+  .option-container {
+    padding: 1rem;
+  }
+  
+  .card-under-option {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 320px) {
+  .option-container {
+    padding: 0.5rem;
+  }
+  
+  .card-under-option {
+    gap: 5px;
+  }
+}

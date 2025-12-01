@@ -1,0 +1,153 @@
+.card-video {
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  background-color: #fff;
+  margin: 1rem auto; 
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.card-video:hover {
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-content-upper {
+  width: 100%;
+  padding: 0; /* Remove padding for iframe */
+}
+
+.card-content-upper iframe {
+  width: 100%;
+  height: 20vh;
+  border-radius: 10px;
+}
+
+.card-content-lower {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-date, .card-channel, .card-text {
+  margin-bottom: 0.5rem;
+}
+
+.card-date {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.card-channel {
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: bold;
+}
+
+.card-text {
+  text-align: start ;
+  font-size: 1rem;
+  color: #333;
+  margin-top: 0.5rem;
+}
+
+/* Style for the horizontal rule */
+.card-content-lower hr {
+  width: 20%;
+  border: none;
+  border-top: 2px solid rgb(13, 13, 160); /* Bold blue color */
+  margin: 0.5rem 0;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+  .card-video {
+    width: 90%;
+  }
+  .card-content-upper, .card-content-lower {
+    padding: 0.8rem;
+  }
+  .card-content-upper iframe {
+    height: 18vh;
+  }
+  .card-date {
+    font-size: 0.7rem;
+  }
+  .card-channel {
+    font-size: 0.8rem;
+  }
+  .card-text {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-video {
+    width: 90%;
+  }
+  .card-content-upper, .card-content-lower {
+    padding: 0.7rem;
+  }
+  .card-content-upper iframe {
+    height: 16vh;
+  }
+  .card-date {
+    font-size: 0.6rem;
+  }
+  .card-channel {
+    font-size: 0.7rem;
+  }
+  .card-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-video {
+    width: 100%;
+  }
+  .card-content-upper, .card-content-lower {
+    padding: 0.5rem;
+  }
+  .card-content-upper iframe {
+    height: 14vh;
+  }
+  .card-date {
+    font-size: 0.5rem;
+  }
+  .card-channel {
+    font-size: 0.6rem;
+  }
+  .card-text {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .card-video {
+    width: 70vw;
+  }
+  .card-content-upper, .card-content-lower {
+    padding: 0.5rem;
+  }
+  .card-content-upper iframe {
+    height: 12vh;
+  }
+  .card-date {
+    font-size: 0.4rem;
+  }
+  .card-channel {
+    font-size: 0.5rem;
+  }
+  .card-text {
+    font-size: 0.6rem;
+  }
+}

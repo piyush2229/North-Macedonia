@@ -1,0 +1,136 @@
+.consular-detail-view-container {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  padding: 20px;
+}
+
+.consular-name_path {
+  font-size: 1rem;
+  width: 100%;  
+  background-color: rgba(128, 128, 128, 0.178);
+  padding: 2rem;
+  height: auto;
+  border-radius: 5px;
+}
+
+.consular-path-text {
+  color: gray;
+}
+
+.consular-heading {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.consular-content_nav {
+  padding: 2rem;
+  display: flex;
+  flex-direction: row;
+}
+
+.consular-content-text {
+  flex-grow: 1;
+  gap: 2rem;
+  padding-right: 1rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.consular-content-text table {
+  background-color: #f2f2f2;
+  width: 100%; /* Default width */
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.consular-content-text table, .consular-content-text th, .consular-content-text td {
+  border: 1px solid #ccc;
+}
+
+.consular-content-text th, .consular-content-text td {
+  width: 30%;
+  padding: 10px;
+  text-align: left;
+}
+
+.consular-content-text th {
+  text-align: center;
+}
+
+.consular-content-text h3 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.consular-content-text p {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+@media (max-width: 1200px) {
+  .consular-detail-view-container {
+    padding: 15px;
+  }
+
+  .consular-heading {
+    font-size: 1.8rem;
+  }
+
+  .consular-content-text table {
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .consular-detail-view-container {
+    padding: 10px;
+  }
+
+  .consular-heading {
+    font-size: 1.6rem;
+  }
+
+  .consular-name_path {
+    font-size: 0.9rem;
+  }
+
+  .consular-content_nav {
+    flex-direction: column;
+  }
+
+  .consular-content-text table {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .consular-detail-view-container {
+    padding: 5px;
+  }
+
+  .consular-heading {
+    font-size: 1.4rem;
+  }
+
+  .consular-name_path {
+    font-size: 0.8rem;
+  }
+
+  .consular-content-text {
+    font-size: 0.9rem;
+  }
+
+  .consular-content-text table {
+    width: 100%;
+    display: block;
+    overflow-x: auto;
+  }
+}

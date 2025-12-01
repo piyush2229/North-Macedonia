@@ -1,0 +1,47 @@
+.consular-nav {
+  border-radius: 1rem;
+  padding: 5%;
+  background-color: rgba(131, 128, 128, 0.3);
+  width: 100vw;
+  height: 18rem;
+  max-width: 15rem; /* Max width of 15rem */
+  text-align: center;
+  margin: 1rem auto; /* Center the nav */
+}
+
+.consular-nav h2 {
+  font-size: 1.5em;
+  padding-bottom: 1rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid black;
+}
+
+.consular-nav ul {
+  list-style: none;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.consular-nav ul li {
+  border: 1px solid black;
+  width: 100%; /* Full width with padding */
+  cursor: pointer;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.consular-nav ul li:hover {
+  background-color: #f0f0f0;
+}
+
+.consular-nav ul li:last-child {
+  border-bottom: 1px solid black; /* Ensure the last li does not have a bottom border */
+}
+
+@media (max-width: 768px) {
+  .consular-nav {
+    display: none; /* Hide the bilateral-nav for widths less than 768px */
+  }
+}

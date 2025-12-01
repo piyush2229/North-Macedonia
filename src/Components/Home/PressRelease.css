@@ -1,0 +1,49 @@
+.press {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.button {
+    margin-top: 0.5rem;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.button-read-more,
+.button-press-more {
+    width: 8rem;
+    height: 3.3rem;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(26, 16, 90);
+}
+
+@media (max-width: 1024px) {
+    .press {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .press {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 375px) {
+    .button-read-more,
+    .button-press-more {
+        width: 100%;
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+}

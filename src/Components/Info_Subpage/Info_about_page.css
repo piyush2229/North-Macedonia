@@ -1,0 +1,64 @@
+.info-about-page-banner {
+  width: 100%;
+  margin: 0.2rem auto;
+  background: url(../../Assets/image 17.png)no-repeat;
+  background-size: cover;
+  background-color: rgba(6, 39, 51,0.5);
+  border-radius: 10px;
+  text-align: center;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px; 
+}
+
+.info-about-page-banner p {
+  font-size: 1.5rem;
+  color: white;
+  margin: 0;
+  padding: 1px;
+  border-radius: 5px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+  .info-about-page-banner {
+    height: 180px;
+  }
+
+  .info-about-page-banner p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .info-about-page-banner {
+    height: 160px;
+  }
+
+  .info-about-page-banner p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .info-about-page-banner {
+    height: 140px;
+  }
+
+  .info-about-page-banner p {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .info-about-page-banner {
+    height: 120px;
+    padding: 5px;
+  }
+
+  .info-about-page-banner p {
+    font-size: 0.7rem;
+  }
+}

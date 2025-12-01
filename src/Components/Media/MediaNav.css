@@ -1,0 +1,111 @@
+.media-nav {
+  border-radius: 1rem;
+  padding: 0 4%;
+  padding-top: 1px;
+  padding-bottom: 4%;
+  background-color: rgba(131, 128, 128, 0.3);
+  width: 100vw;
+  height: auto;
+  max-width: 15rem; /* Max width of 15rem */
+  text-align: center;
+  margin: 1rem auto; /* Center the nav */
+}
+
+.media-nav h2 {
+  font-size: 1em;
+  padding-bottom: 1rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid black;
+}
+
+.media-nav ul {
+  list-style: none;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.media-nav ul li {
+  border: 1px solid black;
+  width: calc(100%); /* Full width with padding */
+  cursor: pointer;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  color: black; /* Set text color to black */
+}
+
+.media-nav ul li:hover {
+  background-color: #f0f0f0;
+  color: black; /* Ensure text color remains black */
+}
+
+.media-nav ul li:last-child {
+  border-bottom: 1px solid black; /* Ensure the last li does not have a bottom border */
+}
+
+.media-nav ul li a {
+  color: black; /* Ensure NavLink text color is black */
+  text-decoration: none;
+}
+
+.media-nav ul li a:hover {
+  color: black; /* Ensure NavLink text color remains black on hover */
+}
+
+.media-nav ul li a.active-link {
+  color: black;
+  border-bottom: 2px solid black;
+}
+
+@media (max-width: 1024px) {
+  .media-nav {
+    max-width: 12rem; /* Adjust max width for medium screens */
+    height: auto; /* Adjust height */
+  }
+
+  .media-nav ul li {
+    width: calc(100% - 10px); /* Adjust width */
+  }
+}
+
+@media (max-width: 768px) {
+  .media-nav {
+    max-width: 10rem; /* Adjust max width for small screens */
+    height: auto; /* Adjust height */
+  }
+
+  .media-nav ul li {
+    width: calc(100% - 10px); /* Adjust width */
+  }
+}
+
+@media (max-width: 480px) {
+  .media-nav {
+    width: 90vw; /* Full width */
+    max-width: none; /* Remove max-width */
+    height: auto; /* Adjust height */
+  }
+
+  .media-nav ul li {
+    width: 100%; /* Full width */
+  }
+}
+
+@media (max-width: 375px) {
+  .media-nav {
+    width: 100vw; /* Full width */
+    max-width: none; /* Remove max-width */
+    height: auto; /* Adjust height */
+  }
+
+  .media-nav ul li {
+    width: 100%; /* Full width */
+  }
+}
+
+@media (max-width: 768px) {
+  .media-nav {
+    display: none; /* Hide the media-nav for widths greater than or equal to 768px */
+  }
+}

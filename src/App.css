@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif; /* Apply the imported font */
+  box-sizing: border-box; /* Ensure padding and border are included in the element's total width and height */
+}
+
+body {
+  height: 100%;
+  overflow-x: hidden;
+  width: 100%;
+}

@@ -1,0 +1,111 @@
+.faqs-content {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .upper-faqs {
+    font-size: 1rem;
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.178);
+    padding: 2rem;
+    height: auto;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  
+  .upper-faqs h1 {
+    text-align: center;
+    margin-top: 1.6rem;
+    font-size: 2rem;
+  }
+  
+  .upper-faqs p {
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .lower-content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .lower-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .lower-content p {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  @media (max-width: 1200px) {
+    .upper-faqs {
+      padding: 1.5rem;
+    }
+  
+    .upper-faqs h1 {
+      font-size: 1.8rem;
+    }
+  
+    .upper-faqs p {
+      font-size: 0.95rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .upper-faqs {
+      padding: 1rem;
+    }
+  
+    .upper-faqs h1 {
+      font-size: 1.6rem;
+    }
+  
+    .upper-faqs p {
+      font-size: 0.9rem;
+    }
+  
+    .lower-content {
+      padding: 1rem;
+    }
+  
+    .lower-content h2 {
+      font-size: 1.4rem;
+    }
+  
+    .lower-content p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .upper-faqs {
+      padding: 0.5rem;
+    }
+  
+    .upper-faqs h1 {
+      font-size: 1.4rem;
+    }
+  
+    .upper-faqs p {
+      font-size: 0.85rem;
+    }
+  
+    .lower-content {
+      padding: 0.5rem;
+    }
+  
+    .lower-content h2 {
+      font-size: 1.2rem;
+    }
+  
+    .lower-content p {
+      font-size: 0.85rem;
+    }
+  }
+  

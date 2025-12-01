@@ -1,0 +1,130 @@
+/* Base Styles */
+.event-photo {
+  padding: 1rem; /* Padding to ensure content does not touch the edges */
+}
+
+/* Upper Content Styling */
+.upper-content-event-photo {
+  font-size: 1rem;
+  width: 100%;
+  background-color: rgba(128, 128, 128, 0.178);
+  padding: 2rem;
+  height: auto;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.event-photo-text-what {
+  display: flex;
+  flex-direction: column;
+}
+
+.media-text-what-text {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Lower Content Styling */
+.lower-content-event-photo {
+  display: flex;
+  margin-top: 2rem;
+  justify-content: space-between; /* Ensure space between content and nav */
+}
+
+/* Event Gallery Cards */
+.cards-total-event {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 80%;
+}
+
+.cards-event {
+  flex: 1 1 calc(45% - 2rem); /* Responsive width with gap consideration */
+  padding: 1rem;
+}
+
+/* Media Navigation Styling */
+.media-nav-event {
+  flex: 1 1 20%;
+}
+
+@media (max-width: 1024px) {
+  .upper-content-event-photo {
+    font-size: 0.9rem;
+    padding: 1.5rem;
+  }
+
+  .media-text-what-text {
+    font-size: 1.8rem;
+  }
+
+  .cards-total-event,
+  .media-nav-event {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .upper-content-event-photo {
+    font-size: 0.8rem;
+    padding: 1rem;
+  }
+
+  .lower-content-event-photo {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cards-total-event {
+    width: 100%;
+    flex-direction: column; /* Add this line to change flex direction to column */
+  }
+
+  .cards-event {
+    width: 100%; /* Make cards take full width */
+  }
+
+  .media-nav-event {
+    width: 100%;
+  }
+
+  .media-text-what-text {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .upper-content-event-photo {
+    font-size: 0.7rem;
+    padding: 0.5rem;
+  }
+
+  .cards-total-event,
+  .media-nav-event {
+    width: 100%;
+  }
+
+  .media-text-what-text {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .upper-content-event-photo {
+    font-size: 0.6rem;
+    padding: 0.5rem;
+  }
+
+  .cards-total-event,
+  .media-nav-event {
+    width: 100%;
+  }
+
+  .media-text-what-text {
+    font-size: 1.2rem;
+  }
+}
+  

@@ -1,0 +1,372 @@
+.nav {
+  overflow-x: hidden;
+}
+
+.upper-nav {
+  height: 0.6rem;
+  width: 100vw;
+  background: linear-gradient(to right, rgb(255, 143, 28), white, green);
+}
+
+.nav-logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  height: 10rem;
+  background: url(../../Assets/image 17.png)no-repeat;
+  background-size: cover;
+  background-color: rgba(6, 39, 51);
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.logo img {
+  height: 9rem;
+  object-fit: contain;
+  margin: 15px;
+}
+
+.flags img {
+  height: 4rem;
+  padding: 0.3rem;
+  object-fit: contain;
+  margin: 15px;
+}
+
+.nav-text {
+  font-size: 2rem;
+  font-weight: 800;
+  color: white;
+  text-align: center;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.listItems {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.listItems ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(204, 200, 211);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.listItems ul li {
+  padding: 1rem;
+  font-weight: 600;
+  color: rgb(24, 18, 95);
+  text-align: center;
+  border-right: 1px solid black;
+  flex: 1;
+}
+
+.listItems ul li:last-child {
+  border-right: none;
+}
+
+.listItems ul li a {
+  text-decoration: none;
+  color: rgb(24, 18, 95);
+}
+
+.listItems ul li a:hover {
+  text-decoration: none;
+  color: rgb(23, 16, 100);
+  opacity: 0.5;
+}
+
+.hamburger-wrapper {
+  display: none;
+}
+
+.hamburger {
+  width: 2rem;
+  height: 1.5rem;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.hamburger div {
+  width: 100%;
+  height: 0.25rem;
+  background-color: black;
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.bar1 {
+  width: 1rem;
+  top: 0;
+}
+
+.hamburger.open{
+  width: 3rem;
+}
+.bar2 {
+  top: 0.625rem; /* Adjust this to reduce the gap between bars */
+}
+
+.bar3 {
+  top: 1.25rem;
+}
+
+.hamburger.open div {
+  width: 2.5rem ;
+}
+
+.hamburger.open .bar1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open .bar2 {
+  opacity: 0;
+}
+
+.hamburger.open .bar3 {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+@media (max-width: 677px) {
+  .upper-nav {
+    width: 100%;
+  }
+
+  .nav-logo {
+    flex-direction: column;
+    padding: 1rem;
+    height: auto;
+  }
+
+  .logo img, .flags img {
+    height: 4rem;
+    margin: 10px;
+    object-fit: contain;
+  }
+
+  .nav-text {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .listItems {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    background-color: rgb(252, 251, 252);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    margin-top: 0;
+  }
+
+  .listItems.open {
+    right: 0;
+  }
+
+  .listItems ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .listItems ul li {
+    margin: 0.5rem 0 0.5rem;
+    width: 100%;
+    border-right: none;
+    padding: 1rem;
+    background-color: white;
+  }
+
+  .listItems ul li:last-child {
+    border-bottom: none;
+  }
+
+  .hamburger-wrapper {
+    display: block;
+    top: 1.2rem;
+    right: 1rem;
+    z-index: 1002;
+    position: absolute;
+  }
+}
+
+@media (max-width: 425px) {
+  .nav-logo {
+    margin-top: 3rem;
+    display: flex;
+    padding: 1rem;
+    height: auto;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .flags {
+    display: flex;
+    align-items: center;
+  }
+
+  .flags img {
+    height: 2.5rem;
+    margin: 5px;
+  }
+
+  .nav-text {
+    font-size: 0.8rem;
+    letter-spacing: 0px;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .listItems {
+    top: 3rem;
+    right: -100%;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(251, 251, 252);
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .listItems.open {
+    right: 0;
+  }
+
+  .listItems ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .listItems ul li {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid black;
+    background-color: white;
+    padding: 1rem;
+  }
+
+  .listItems ul li:last-child {
+    border-bottom: none;
+  }
+
+  .hamburger-wrapper {
+    display: block;
+    top: 1rem;
+    z-index: 1002;
+    position: absolute;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 678px) {
+  .listItems {
+    display: flex !important;
+    position: static !important;
+    top: auto !important;
+    height: auto !important;
+    background-color: transparent !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+  }
+
+  .listItems ul {
+    flex-direction: row !important;
+  }
+
+  .hamburger-wrapper {
+    display: none !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .nav-logo {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    height: auto;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .flags {
+    display: flex;
+    align-items: center;
+  }
+
+  .flags img {
+    height: 2.5rem;
+    margin: 5px;
+  }
+
+  .nav-text {
+    font-size: 0.8rem;
+    letter-spacing: 0px;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .listItems {
+    top: 3rem;
+    right: -100%;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(251, 251, 252);
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .listItems.open {
+    right: 0;
+  }
+
+  .listItems ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .listItems ul li {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid black;
+    background-color: white;
+    padding: 1rem;
+  }
+
+  .listItems ul li:last-child {
+    border-bottom: none;
+  }
+
+  .hamburger-wrapper {
+    top: 1rem;
+    z-index: 1002;
+    position: absolute;
+    max-width: calc(100% - 2rem); 
+  }
+}
